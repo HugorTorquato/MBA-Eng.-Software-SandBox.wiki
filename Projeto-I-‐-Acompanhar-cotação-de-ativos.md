@@ -1,0 +1,1 @@
+This project aims to create a simple CRUD using DJANGO, FastAPI, JS, HTML, and CSS
