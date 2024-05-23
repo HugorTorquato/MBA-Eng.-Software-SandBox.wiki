@@ -26,3 +26,6 @@
 5. Create a superuser to access the application admin page (It'll ask the password later on )
 `python manage.py createsuperuser --username <USER>`
 6. Include the new mode class into the admin panel updating /STOCK/admin.py
+
+## Unittests
+1. Run them with `./manage.py test`
